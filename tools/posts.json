@@ -1,0 +1,67 @@
+{
+  "_note": "Newest first. To link a frame to one exact post, replace the linkedin/instagram value with that post's URL, then run: python3 tools/build_posts.py",
+  "posts": [
+    {
+      "slug": "x-accounts",
+      "title": "10 X Accounts Every Aspiring AI Engineer Should Follow",
+      "hook": "Ten X accounts that teach AI engineering in the open: LLMs, evals, agents, and production. Here is what to learn from each one.",
+      "slides": 12
+    },
+    {
+      "slug": "agent-sandboxes",
+      "title": "AI Agent Sandboxes",
+      "hook": "If an AI agent can run commands on your laptop, it can reach everything you can: your SSH keys, your browser sessions, every repo on the disk.",
+      "slides": 9
+    },
+    {
+      "slug": "computer-use-agents",
+      "title": "Computer-Use Agents",
+      "hook": "Could an AI agent book your concert tickets the second they go on sale? A computer-use agent looks at the screen, then clicks, types and scrolls.",
+      "slides": 9
+    },
+    {
+      "slug": "inference-engines",
+      "title": "Types of Inference Engines",
+      "hook": "A trained model is a file of numbers. The program that runs it decides your latency and your bill.",
+      "slides": 9
+    },
+    {
+      "slug": "ai-guardrails",
+      "title": "AI Guardrails",
+      "hook": "A system prompt asks your model to behave. A guardrail makes it. Here is where the checks actually go.",
+      "slides": 9
+    },
+    {
+      "slug": "ai-system-design",
+      "title": "AI System Design",
+      "hook": "Every AI feature splits into two paths: work done before anyone asks, and work you pay for on every single request.",
+      "slides": 20
+    },
+    {
+      "slug": "decision-models",
+      "title": "Decision Models",
+      "hook": "Route this ticket. Flag this message. A decision model returns one typed answer per question in a single pass, with no words to parse.",
+      "slides": 9
+    },
+    {
+      "slug": "llm-inference-engines",
+      "title": "LLM Inference Engines",
+      "hook": "vLLM borrows paging from operating systems. SGLang keeps the cache in a radix tree. What each serving engine actually changes.",
+      "slides": 9
+    },
+    {
+      "slug": "kv-cache",
+      "title": "KV Cache",
+      "hook": "Your long AI chat gets slower the longer it runs. Your second question costs less than your first. One idea explains both.",
+      "slides": 9
+    },
+    {
+      "slug": "async-asyncio",
+      "title": "Async & asyncio",
+      "hook": "Your code isn't slow. It's waiting. Most services spend most of their time blocked on a network call, a database query or a disk read.",
+      "slides": 9
+    }
+  ],
+  "linkedin": "https://www.linkedin.com/in/keer718/recent-activity/all/",
+  "instagram": "https://www.instagram.com/qriositybykeerthi/"
+}
