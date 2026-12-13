@@ -2,6 +2,5 @@
 
 ## Posts carousel
 
-The "latest posts" slideshow is built from `tools/posts.json`.
-To add a post, drop its cover slide in `images/posts/<slug>.jpg` (720x900), add an entry to the JSON, and run `python3 tools/build_posts.py`.
-Each entry can set its own `linkedin` and `instagram` URL to link that frame to the exact post; otherwise it links to the profiles.
+The "latest posts" slideshow shows published Substack posts from `tools/posts.json`.
+To add a post, save its cover image as `images/posts/<slug>.jpg`, add an entry (slug, title, hook, date, url) to the JSON, and run `python3 tools/build_posts.py`.

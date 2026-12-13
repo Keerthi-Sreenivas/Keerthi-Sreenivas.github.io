@@ -348,20 +348,33 @@ button:focus-visible {
 
 .carousel-slide {
   flex: 0 0 100%;
-  display: grid;
-  grid-template-columns: 240px 1fr;
-  gap: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
   padding: 1.25rem;
-  align-items: center;
+}
+
+/* Covers come in every shape, so fit each one inside a fixed box */
+.slide-media {
+  display: block;
+  height: 320px;
+  background-color: #f1eee8;
+  border: 1px solid var(--border);
 }
 
 .carousel-slide img {
   width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
+  height: 100%;
+  object-fit: contain;
   display: block;
-  border: 1px solid var(--border);
+}
+
+.slide-text h3 a {
+  color: var(--fg);
+}
+
+.slide-text h3 a:hover {
+  color: var(--accent);
 }
 
 .slide-kicker {
@@ -382,15 +395,6 @@ button:focus-visible {
 .slide-hook {
   font-size: 0.95rem;
   color: var(--fg-muted);
-}
-
-.slide-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
-  margin-top: 0.9rem;
-  font-size: 0.9rem;
-  font-weight: 500;
 }
 
 .carousel-progress {
@@ -457,14 +461,8 @@ button:focus-visible {
 }
 
 @media (max-width: 560px) {
-  .carousel-slide {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-
-  .carousel-slide img {
-    max-width: 320px;
-    margin: 0 auto;
+  .slide-media {
+    height: 220px;
   }
 
   .carousel-dots {
@@ -480,5 +478,53 @@ button:focus-visible {
   .carousel-track,
   .carousel-progress span.run {
     transition: none;
+  }
+}
+
+/* Header: square photo on the left, card on the right, same height */
+.header-row {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.header-photo {
+  position: relative;
+  flex-shrink: 0;
+  width: 144px;
+  height: 144px;
+}
+
+.header-photo img {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 1px solid var(--fg);
+}
+
+.header-photo::after {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  right: -6px;
+  bottom: -6px;
+  border: 1px solid var(--border);
+  pointer-events: none;
+  z-index: 1;
+}
+
+@media (max-width: 560px) {
+  .header-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header-photo {
+    width: 140px;
+    height: 140px;
   }
 }
