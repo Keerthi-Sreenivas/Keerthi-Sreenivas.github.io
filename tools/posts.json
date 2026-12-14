@@ -1,6 +1,14 @@
 {
-  "_note": "Newest first. Published Substack posts. Cover images live in images/posts/<slug>.jpg. After editing, run: python3 tools/build_posts.py",
+  "_note": "Pinned post first, then newest first. Published Substack posts. Cover images live in images/posts/<slug>.jpg. After editing, run: python3 tools/build_posts.py",
   "posts": [
+    {
+      "slug": "origin-of-em-dashes-in-ai",
+      "title": "Origin of Em-dashes in AI",
+      "hook": "Why does ChatGPT use so many em-dashes?",
+      "date": "2026-02-08",
+      "url": "https://qriositybykeerthi.substack.com/p/origin-of-em-dashes-in-ai",
+      "pinned": true
+    },
     {
       "slug": "creating-a-vision-board-for-your",
       "title": "Creating a 2027 vision board for your Tech Career",
@@ -49,13 +57,6 @@
       "hook": "Train Your Agent’s Instructions, Like You Train a Neural Network. This blog breaks down Microsoft's skill evaluation & improvement framework https://github.com/microsoft/SkillOpt",
       "date": "2026-06-10",
       "url": "https://qriositybykeerthi.substack.com/p/what-is-skillopt"
-    },
-    {
-      "slug": "origin-of-em-dashes-in-ai",
-      "title": "Origin of Em-dashes in AI",
-      "hook": "Why does ChatGPT use so many em-dashes?",
-      "date": "2026-02-08",
-      "url": "https://qriositybykeerthi.substack.com/p/origin-of-em-dashes-in-ai"
     },
     {
       "slug": "secure-your-environment-for-code",
