@@ -328,6 +328,107 @@ h2::before {
   top: -0.3rem;
 }
 
+/* Experience: a timeline with logo tiles on a dashed ink rail */
+.xp {
+  list-style: none;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.xp-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 76px;
+  bottom: -1.5rem;
+  left: 31px;
+  border-left: 2px dashed var(--fg);
+  opacity: 0.35;
+}
+
+.xp-item {
+  position: relative;
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.xp-logo {
+  position: relative;
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background: #ffffff;
+  border: 2px solid var(--fg);
+  box-shadow: 4px 4px 0 0 var(--accent), 4px 4px 0 2px var(--fg);
+}
+
+.xp-logo img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.xp-logo-type {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: var(--fg);
+  background: var(--accent);
+}
+
+.xp-logo-q {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 2rem;
+  background: var(--surface);
+}
+
+.xp-body {
+  min-width: 0;
+  padding-top: 0.1rem;
+}
+
+.xp-when {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--fg-muted);
+}
+
+.xp-now .xp-when::before {
+  content: 'now playing ';
+  display: inline-block;
+  margin-right: 0.5rem;
+  padding: 0 0.35rem;
+  background: var(--fg);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.xp-body h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.35;
+  color: var(--fg);
+  margin: 0.2rem 0 0.35rem;
+}
+
+.xp-desc {
+  font-size: 0.95rem;
+  color: var(--fg-muted);
+}
+
 /* Link list */
 .link-list {
   list-style: none;
